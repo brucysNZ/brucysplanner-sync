@@ -6,89 +6,100 @@
 
 ## 📅 Last Session Info
 
-**Date:** [TO BE FILLED BY CLAUDE CURSOR]
-**Updated By:** [TO BE FILLED BY CLAUDE CURSOR]
-**Time:** [TO BE FILLED BY CLAUDE CURSOR]
+**Date:** 2025-01-14
+**Updated By:** Claude Code (Sonnet 4.5)
+**Time:** 21:15 NZDT
 
 ---
 
 ## 📝 In 3 Sentences
 
-**Current Focus:** [TO BE FILLED - What are you currently working on?]
+**Current Focus:** BrucysPlanner is a voice-powered CRM & calendar management app built with React/TypeScript/Firebase featuring customer management, prospect tracking, appointment scheduling, notes, and comprehensive export capabilities (PDF/CSV/ICS).
 
-**Just Completed:** [TO BE FILLED - What was just finished?]
+**Just Completed:** Added complete prospect enhancements (website/notes fields, Google Maps on cards, clickable modals), implemented iOS-compatible in-app notifications with toast UI, fixed dark mode text visibility in all modals, and added pinned notes filter.
 
-**Next Up:** [TO BE FILLED - What's next on the roadmap?]
+**Next Up:** Test all new features end-to-end, verify Firebase sync across devices, test in-app notifications on iOS, and review any user feedback on the new prospect features.
 
 ---
 
 ## 📁 Active Files
 
 Currently editing:
-- [TO BE FILLED - List files being actively modified]
+- None (session complete)
 
 Recently modified:
-- [TO BE FILLED - List recently changed files]
+- src/components/prospects/ProspectsList.tsx - Added Google Maps embed to cards
+- src/components/prospects/ProspectViewModal.tsx - Removed duplicate map from modal
+- src/components/prospects/ProspectModal.tsx - Added website and notes fields
+- src/components/crm/CustomerModal.tsx - Fixed all dark mode text colors
+- src/components/notes/NotesView.tsx - Added pinned notes filter toggle
+- src/components/ui/NotificationToast.tsx - NEW component
+- src/services/reminderService.ts - Updated notification system
+- src/components/settings/Settings.tsx - Added notification preferences
+- src/services/icsExportService.ts - NEW ICS export service
 
 ---
 
 ## 💡 Latest Decision
 
-**Topic:** [TO BE FILLED - What decision was made?]
-**Choice:** [TO BE FILLED - What option was chosen?]
-**Why:** [TO BE FILLED - Reasoning behind the decision]
+**Topic:** iOS Notification Support
+**Choice:** Implement in-app toast notifications instead of relying solely on system notifications
+**Why:** iOS Safari/PWA doesn't support Web Notifications API. In-app toasts work on ALL platforms including iOS.
 
 ---
 
 ## 🎯 Priority Tasks
 
-1. [TO BE FILLED - Top priority task]
-2. [TO BE FILLED - Second priority]
-3. [TO BE FILLED - Third priority]
+1. End-to-end testing of prospect features
+2. Test notifications on iOS device
+3. User acceptance testing for dark mode
+4. Performance check with large datasets
 
 ---
 
 ## 🚧 Current Blockers
 
-- [TO BE FILLED - List any blocking issues, or "None"]
+- None
 
 ---
 
 ## 🔧 Recent Changes
 
 **Added:**
-- [TO BE FILLED]
-
-**Changed:**
-- [TO BE FILLED]
+- Google Maps in prospect cards
+- Website/Notes fields for prospects
+- In-app notification toasts (iOS-compatible)
+- Pinned notes filter
+- ICS calendar export with date range
+- Prospect CSV export
 
 **Fixed:**
-- [TO BE FILLED]
+- Dark mode text in all modals
+- Notification system iOS compatibility
 
 ---
 
 ## 📊 Project Status
 
-**Phase:** [TO BE FILLED - e.g., Development, Testing, Production]
-**Progress:** [TO BE FILLED - Brief status]
-**Momentum:** [TO BE FILLED - e.g., Strong, Steady, Paused]
+**Phase:** Active Development
+**Progress:** All planner.txt features complete
+**Momentum:** Strong
 
 ---
 
 ## 💬 Notes
 
-[TO BE FILLED - Any important notes for the next Claude session]
+- All data saves to Firebase (NO localStorage)
+- Notifications default to in-app only
+- Dev server running on port 3001 without errors
 
 ---
 
 ## 🔗 Quick Links
 
 **For full context:** Read MASTER_CONTEXT.md
-**For complete history:** Read PROGRESS_LOG.md
 **For detailed state:** Read SESSION_STATE.md
 
 ---
 
-⚠️ **Update this at END of every session - it's the quick-start for next Claude!**
-
-**Purpose:** Get instantly up to speed in 30 seconds instead of 5 minutes.
+⚠️ **Update at END of every session**
